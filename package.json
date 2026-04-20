@@ -1,0 +1,6 @@
+{
+  "name": "@malliq/leaflet.heat",
+  "version": "0.2.0",
+  "description": "Leaflet heat plugin - dist only vendor package",
+  "main": "dist/leaflet-heat.js"
+}
